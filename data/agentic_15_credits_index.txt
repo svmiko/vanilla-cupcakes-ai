@@ -1,0 +1,26 @@
+Credits
+
+Credits
+This Agentic AI Primer is curated by the following contributors from GovTech's AI Practice Group:
+Watson Chua (
+watson_chua@tech.gov.sg
+)
+Ng Shangru (
+ng_shangru@tech.gov.sg
+)
+Wilson Ng (
+wilson_ng@tech.gov.sg
+)
+Isaac Lim (
+isaac_lim@tech.gov.sg
+),
+with inputs from our AI Practice colleagues:
+Rachel Shong (
+rachel_shong@tech.gov.sg
+)
+Lois Ji (
+lois_ji@tech.gov.sg
+)
+Kenneth Liong (
+kenneth_liong@tech.gov.sg
+)

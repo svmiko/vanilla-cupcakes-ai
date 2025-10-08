@@ -1,0 +1,161 @@
+References
+
+References
+A3Logics. AI Agents in Finance: Use Cases, Benefits and Challenges. Retrieved from
+https://www.a3logics.com/blog/ai-agents-in-finance/
+Aisera. Generative AI in Healthcare: Use Cases and Challenges. Retrieved from
+https://aisera.com/blog/generative-ai-chatgpt-in-healthcare/
+Aisera. What is Agentic AI? Retrieved from
+https://aisera.com/blog/agentic-ai/
+Akira AI. AI Agents Transforming Healthcare from Diagnosis to Treatment. Retrieved from
+https://www.akira.ai/blog/ai-agents-for-healthcare/
+Amazon Web Services. What are AI Agents? - Artificial Intelligence - AWS. Retrieved from
+https://aws.amazon.com/what-is/ai-agents/
+Appic Softwares. AI Agents in Ecommerce: Application, Benefits and Challenges. Retrieved from
+https://appicsoftwares.com/blog/ai-agents-in-ecommerce/
+Appventurez. Top 10 use cases of Generative AI in finance. Retrieved from
+https://www.appventurez.com/blog/use-cases-of-generative-ai-in-finance/
+Armedia. AI Predictions for 2025: The Rise of Generative AI, AI Agents, and Their Transformative Impact Across Government and the Private Sector. Retrieved from
+https://armedia.com/blog/ai-predictions-for-2025-the-rise-of-generative-ai-ai-agents-and-their-transformative-impact-across-government-and-the-private-sector/
+Atomicwork. Top 25+ AI agent use cases for enterprises. Retrieved from
+https://www.atomicwork.com/blog/ai-agent-use-cases/
+Augmentir. What are AI Agents in Manufacturing? Retrieved from
+https://www.augmentir.com/glossary/ai-agents-in-manufacturing/
+BCG. AI Agents: What They Are and Their Business Impact. Retrieved from
+https://www.bcg.com/capabilities/artificial-intelligence/ai-agents/
+Becker's Hospital Review. Healthcare enters AI agent era. Retrieved from
+https://www.beckershospitalreview.com/artificial-intelligence/healthcare-enters-ai-agent-era.html/
+bgiri-gcloud. How AI is Revolutionizing Manufacturing Industries: Exploring Generative AI Use Cases. Retrieved from
+https://bgiri-gcloud.medium.com/how-ai-is-revolutionizing-manufacturing-industries-exploring-generative-ai-use-cases-11413934dc37/
+Boston, W. Understanding Generative AI Agents and Their Impact. Retrieved from
+https://wallyboston.com/generative-ai-agents/
+Calls9 Insights. 8 Generative AI Use Cases in Healthcare. Retrieved from
+https://www.calls9.com/blogs/8-generative-ai-use-case-in-healthcare/
+Chip Huyen. (2025, January 7). Agents. Retrieved from
+https://huyenchip.com/2025/01/07/agents.html/
+Cloud.google.com. What are AI agents? Definition, examples, and types | Google Cloud. Retrieved from
+https://cloud.google.com/discover/what-are-ai-agents/
+Crew AI. Retrieved from
+https://www.crewai.com/
+Datalytics. What are generative AI agents and how are they built? Retrieved from
+https://www.datalytics.com/en/blog/what-are-generative-ai-agents-and-how-are-they-built/
+Deloitte. Autonomous generative AI agents: Under development. Retrieved from
+https://www2.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2025/autonomous-generative-ai-agents-still-under-development.html/
+GitHub. What are AI agents? Retrieved from
+https://github.com/resources/articles/ai/what-are-ai-agents/
+Glean. A complete guide to generative AI agents in 2025. Retrieved from:
+https://www.glean.com/blog/guide-genai-agents-2024/
+Glide Blog. The complete guide to agentic Al for businesses. Retrieved from
+https://www.glideapps.com/blog/agentic-ai/
+Google Cloud. (2025). 5 AI Trends Shaping the Future of Public Sector in 2025 | Google Retrieved from
+https://cloud.google.com/blog/topics/public-sector/5-ai-trends-shaping-the-future-of-the-public-sector-in-2025/
+GovTech. AI Agents Are Coming to Higher Education. Retrieved from
+https://www.govtech.com/education/higher-ed/ai-agents-are-coming-to-higher-education/
+GovTech. AI Agents for Government: New Study Shows Who's Ready. Retrieved from
+https://www.govtech.com/biz/data/ai-agents-for-government-new-study-shows-whos-ready/
+HatchWorks. Generative AI Use Cases Across Industries: A Strategic 2025 Report. Retrieved from
+https://hatchworks.com/blog/gen-ai/generative-ai-use-cases/
+IBM. Agentic AI vs. Generative AI. Retrieved from:
+https://www.ibm.com/think/topics/agentic-ai-vs-generative-ai/
+IBM. What Is Agentic AI? Retrieved from
+https://www.ibm.com/think/topics/agentic-ai/
+Kanerika. AI Agents in Finance: A New Era of Efficiency and Innovation. Retrieved from
+https://kanerika.com/blogs/ai-agents-in-finance/
+Kartakis, S. (n.d.). Demystifying Generative AI Agents | by Dr Sokratis Kartakis | Google Cloud - Medium. Retrieved from
+https://medium.com/google-cloud/demystifying-generative-ai-agents-cf5ad36322bd/
+LangGraph. Retrieved from
+https://www.langchain.com/langgraph/
+Lastmile AI. MCP-Agent. Retrieved from
+https://github.com/lastmile-ai/mcp-agent/
+LeewayHertz. AI agent for manufacturing: Applications and use cases, components, capabilities, implementation and benefits. Retrieved from
+https://www.leewayhertz.com/ai-agent-for-manufacturing/
+LeewayHertz. AI agents for retail and e-commerce: Capabilities, use cases, benefits and implementation. Retrieved from
+https://www.leewayhertz.com/ai-agents-in-retail-and-ecommerce/
+LeewayHertz. AI in education: Use cases, benefits, solution and implementation. Retrieved from
+https://www.leewayhertz.com/ai-use-cases-in-education/
+LeewayHertz. AI Use Cases & Applications Across Major industries. Retrieved from
+https://www.leewayhertz.com/ai-use-cases-and-applications/
+Lisowski, E. AI Agents vs Agentic AI: What's the Difference and Why Does It Matter? Retrieved from
+https://medium.com/@elisowski/ai-agents-vs-agentic-ai-whats-the-difference-and-why-does-it-matter-03159ee8c2b4/
+Master of Code. Generative AI in Finance: Use Cases & Real Examples | Master of Code Global. Retrieved from
+https://masterofcode.com/blog/generative-ai-in-finance/
+Master of Code. Generative AI in Manufacturing: 6 Use cases + Real-life Examples. Retrieved from
+https://masterofcode.com/blog/generative-ai-in-manufacturing/
+Moveworks. Here's 6 Agentic AI Examples and Use Cases Transforming Businesses. Retrieved from
+https://www.moveworks.com/us/en/resources/blog/agentic-ai-examples-use-cases/
+OpenAI Agents SDK. Retrieved from
+https://openai.github.io/openai-agents-python/
+Oracle. Using AI in Local Government: 10 Use Cases. Retrieved from
+https://www.oracle.com/artificial-intelligence/ai-local-government/
+Performix. A Complete Guide to AI Agents in Manufacturing. Retrieved from
+https://www.performixbiz.com/blog/a-complete-guide-to-ai-agents-in-manufacturing/
+Prismetric. Generative AI in Manufacturing: Use Cases, Benefits and Implementation. Retrieved from
+https://www.prismetric.com/generative-ai-in-manufacturing/
+Productive Edge. Demystifying Agentic AI: How AI Agents Can Change Healthcare Efficiency Now. Retrieved from
+https://www.productiveedge.com/blog/demystifying-agentic-ai-how-ai-agents-can-change-healthcare-efficiency-now/
+Pydantic AI. Retrieved from
+https://ai.pydantic.dev/
+Rapid Innovation. AI Agents in Government 2024: Public Services and Administration. Retrieved from
+https://www.rapidinnovation.io/post/ai-agents-for-government-key-components-applications-and-use-cases/
+Rapid Innovation. AI Agents in Learning 2024 Revolutionizing Education and Training. Retrieved from
+https://www.rapidinnovation.io/post/ai-agents-for-learning-ecosystem-benefits-challenges-use-cases-future/
+Rapid Innovation. Generative AI Agents: Comprehensive Guide to Transformative Technology. Retrieved from
+https://www.rapidinnovation.io/post/what-is-a-generative-ai-agent/
+Relevance AI. E-commerce AI Agents. Retrieved from
+https://relevanceai.com/agent-templates-tasks/e-commerce-ai-agents/
+Roucher, A., Noyan, M., & Wolf, T. Introducing smolagents, a simple library to build agents. Retrieved from
+https://huggingface.co/blog/smolagents/
+RTInsights. What are AI Agents and How Are They Used in Different Industries? Retrieved from
+https://www.rtinsights.com/what-are-ai-agents-and-how-are-they-used-in-different-industries/
+Salesforce. AI Agents for Manufacturing Success | Salesforce US. Retrieved from
+https://www.salesforce.com/manufacturing/artificial-intelligence/ai-agents-for-manufacturing/
+Salesforce. Could AI Agents Address Billions in Unclaimed Government Benefits? New Research Weighs In. Retrieved from
+https://www.salesforce.com/news/stories/public-sector-interaction-stats/
+Salesforce. How Can Financial Services Firms Grow Their Business With Agentforce? Retrieved from
+https://www.salesforce.com/blog/ai-agents-in-financial-services/
+Salesforce. Retail AI Agents: Your Complete Guide. Retrieved from
+https://www.salesforce.com/retail/retail-ai-agents/
+Salesforce. What Are AI Agents? Benefits, Examples, Types. Retrieved from
+https://www.salesforce.com/agentforce/what-are-ai-agents/
+Salesforce. What is Agentic AI? Retrieved from
+https://www.salesforce.com/agentforce/what-is-agentic-ai/
+ServiceNow. (2025). How AI Will Revolutionize Public Services. Retrieved from
+https://www.servicenow.com/blogs/2025/how-ai-will-revolutionize-public-services/
+Smolagents. Retrieved from
+https://github.com/huggingface/smolagents/
+SmythOS. AI Agents in Finance: A Revolutionary Transformation. Retrieved from
+https://smythos.com/ai-industry-solutions/finance/ai-agents-in-finance/
+SmythOS. The Role of Autonomous Agents in Manufacturing. Retrieved from
+https://smythos.com/ai-industry-solutions/manufacturing/autonomous-agents-in-manufacturing/
+SoluteLabs. 9 AI Agents Transforming Healthcare in 2025. Retrieved from
+https://www.solutelabs.com/blog/top-ai-agents-healthcare/
+Springs. Main AI Trends In Education (2025) - Custom AI Agents | Springs. Retrieved from
+https://springsapps.com/knowledge/main-ai-trends-in-education-2024/
+StateTech Magazine. (2025). What Is Agentic AI, and How Can Agencies Use It to Enhance Citizen Services? Retrieved from
+https://statetechmagazine.com/article/2025/03/what-agentic-ai-and-how-can-agencies-use-it-enhance-citizen-services/
+Systango. Generative AI Applications: Innovative Industry Use Cases. Retrieved from
+https://www.systango.com/blog/generative-ai-in-action-real-world-applications-across-industries/
+TechSur. Amplifying Federal Efficiency with Multi-Agentic AI. Retrieved from
+https://techsur.solutions/amplifying-public-sector-efficiency-with-multi-agentic-ai-beyond-task-automation/
+TestingXperts. Why Agentic AI is the Next Big Thing in the Business Industry. Retrieved from
+https://www.testingxperts.com/blog/agentic-ai-in-business-industry/
+The Medical Futurist. AI Agents In Healthcare: What To Expect? Retrieved from
+https://medicalfuturist.com/ai-agents-in-healthcare-what-to-expect/
+UiPath. Say hello to your new (AI agent) financial services colleague. Retrieved from
+https://www.uipath.com/blog/industry-solutions/financial-services-ai-agents/
+UiPath. What is Agentic AI? Retrieved from
+https://www.uipath.com/ai/agentic-ai/
+V7 Labs. 10 Key Use Cases of Generative AI in Finance. Retrieved from
+https://www.v7labs.com/blog/generative-ai-in-finance/
+Vidjet. Ai agents for e-commerce transformation. Retrieved from
+https://www.vidjet.com/blog/ai-agents-for-e-commerce-transformation/
+Weviate. What Are Agentic Workflows? Patterns, Use Cases, Examples, and More. Retrieved from
+https://weaviate.io/blog/what-are-agentic-workflows/
+World Economic Forum. Why should manufacturers embrace AI agents now? Retrieved from
+https://www.weforum.org/stories/2025/01/why-manufacturers-should-embrace-next-frontier-ai-agents/
+Writesonic. 40 AI Agent Use Cases Across Industries [+Real World Examples]. Retrieved from
+https://writesonic.com/blog/ai-agent-use-cases/
+XenonStack. Generative AI in Healthcare System and its Uses | Complete Guide. Retrieved from
+https://www.xenonstack.com/blog/generative-ai-healthcare-system/
+Zapier. What are AI agents? A comprehensive guide. Retrieved from
+https://zapier.com/blog/ai-agent/

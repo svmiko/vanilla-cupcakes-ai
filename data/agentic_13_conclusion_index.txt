@@ -1,0 +1,5 @@
+Conclusion
+
+Conclusion
+AI agents offer a transformative approach for leveraging the capabilities of LLMs in complex and dynamic government environments. By addressing the limitations of LLMs and providing mechanisms for planning, tool integration, memory management, and reasoning, AI agents can significantly enhance the efficiency, productivity, and effectiveness of government operations.
+To realise the full potential of AI agents in the public sector, AI Practice will perform research, experimentation, and capability development in this area. Addressing the challenges and embracing the opportunities will help us unlock the power of AI agents to deliver better services, make more informed decisions, and build a more innovative and responsive public sector.
